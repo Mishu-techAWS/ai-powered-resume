@@ -130,7 +130,7 @@ document.addEventListener('DOMContentLoaded', () => {
     'Prometheus, Grafana and Datadog',
     'Security checks in the pipeline',
     'Python, Go and Bash',
-    'AI voice agents in production',
+    'LLM pipelines and AI agents',
   ];
 
   let pi = 0, ci = 0, deleting = false;
