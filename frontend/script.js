@@ -123,16 +123,14 @@ document.addEventListener('DOMContentLoaded', () => {
   ────────────────────────────────────────────────────── */
   const typedEl    = document.getElementById('typed-text');
   const phrases    = [
-    'AI Product Delivery — Prototype to Production',
-    'AI Voice Screening Agents (Hirova.co)',
-    'Semantic Matching · Vector Embeddings · RAG',
-    'Predictive ML for Luxury Retail (House of ME)',
-    'Agentic AI Workflows & Automation',
-    'LLM Integration — OpenAI · Azure OpenAI · Claude',
-    'Responsible AI — Confidence Scores & Human Review',
-    'Python · FastAPI · REST APIs',
-    'AI Deployments on AWS · Azure · Kubernetes',
-    'CI/CD · IaC · Production-Grade AI Releases',
+    'Kubernetes on AWS, Azure and Google Cloud',
+    'Terraform modules and Ansible',
+    'CI/CD and GitOps with ArgoCD',
+    'SLOs, on-call and incident response',
+    'Prometheus, Grafana and Datadog',
+    'Security checks in the pipeline',
+    'Python, Go and Bash',
+    'AI voice agents in production',
   ];
 
   let pi = 0, ci = 0, deleting = false;
